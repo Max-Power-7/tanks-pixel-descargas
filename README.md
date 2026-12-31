@@ -1,6 +1,6 @@
 # Tanks Pixel Arcade · Descargas
 
-Mi remake de aficionado de Battle City. Defiende tu base, recorre los mapas de la campaña y enfréntate a jefes en solitario o con otra persona en la misma PC. Proyecto no oficial.
+Mi remake de aficionado de Battle City. Defiende tu base, recorre los mapas de la campaña y enfréntate a jefes en solitario o con otra persona, en la misma PC o en red. Proyecto no oficial.
 
 **Descarga directa de la última versión:** https://github.com/Max-Power-7/tanks-pixel-descargas/releases/latest/download/TanksPixel.exe
 
